@@ -1,0 +1,70 @@
+{
+  "index": "OAXI-EU",
+  "version": "4.2 (built from itea.grading)",
+  "onet_release": "31.0",
+  "built": "2026-11-25",
+  "components": {
+    "K": [
+      "K1",
+      "K2"
+    ],
+    "E": [
+      "E1",
+      "E2"
+    ],
+    "entered_because": {
+      "K1": "H2,H6,H8",
+      "K2": "H11B,H12B,H13B",
+      "E1": "H1",
+      "E2": "H9B,H10B"
+    }
+  },
+  "kappa": 0.4,
+  "n_tasks": 18838,
+  "n_isco": 428,
+  "monte_carlo": {
+    "draws": 1000,
+    "seed": 20261023
+  },
+  "H18_E_vs_eloundou": {
+    "r": 0.4498585157915276,
+    "ci95": [
+      0.4271039094191245,
+      0.4718468873529615
+    ],
+    "n": 18735,
+    "clusters": 923
+  },
+  "H18_supported": true,
+  "H19_K_vs_nonroutine_analytical_net_of_job_zone": {
+    "r": 0.23309986949133227,
+    "ci95": [
+      0.17120217555031364,
+      0.2994448573440174
+    ],
+    "n": 911,
+    "clusters": 911
+  },
+  "H19_supported": true,
+  "H20_median_rank_band_5_95": 64.5,
+  "H20_supported": true,
+  "sensitivity_eta2_rank": {
+    "how": 0.029115186536325284,
+    "kappa": 0.019522192298723325,
+    "k_set": 0.10822321297704515,
+    "e_set": 0.5700437659354175,
+    "k_w_first": 0.029718477212682774,
+    "e_w_first": 0.1693776298629548
+  },
+  "convergence_jrc145832_not_independent": {
+    "n_isco3": 127,
+    "pearson": 0.8134721138564591,
+    "spearman": 0.814852353822014
+  },
+  "agreement_with_v40_axi": {
+    "n_isco": 428,
+    "spearman": 0.7953768096931857,
+    "pearson": 0.7506765592065119,
+    "top20_overlap": 11
+  }
+}

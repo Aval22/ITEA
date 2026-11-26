@@ -1,0 +1,61 @@
+
+=== ISCO 2111: puesto 33->56 | OAXI 82.5->82.1 | E 0.783->0.774 (puesto E 28->36) | K 0.753->0.702 (puesto K 54->83)
+  19-2011.00: tareas 17->17 (-0 +0); enlaces DWA 20->20 (-0 +0); K tarea media 0.558->0.565; E 0.638->0.640
+  19-2012.00: tareas 10->16 (-0 +6); enlaces DWA 10->28 (-0 +18); K tarea media 0.722->0.663; E 0.665->0.643
+
+=== ISCO 2142: puesto 39->63 | OAXI 81.6->80.9 | E 0.764->0.762 (puesto E 34->45) | K 0.761->0.695 (puesto K 51->87)
+  17-2051.00: tareas 16->16 (-0 +0); enlaces DWA 19->19 (-0 +0); K tarea media 0.656->0.634; E 0.637->0.624
+  17-2051.01: tareas 26->26 (-0 +0); enlaces DWA 29->29 (-0 +0); K tarea media 0.650->0.625; E 0.643->0.645
+  17-2051.02: tareas 28->28 (-0 +0); enlaces DWA 32->32 (-0 +0); K tarea media 0.686->0.605; E 0.647->0.641
+
+=== ISCO 2145: puesto 50->75 | OAXI 80.2->80.0 | E 0.728->0.723 (puesto E 63->86) | K 0.784->0.733 (puesto K 38->66)
+  17-2041.00: tareas 14->14 (-0 +0); enlaces DWA 18->18 (-0 +0); K tarea media 0.670->0.627; E 0.601->0.586
+
+=== ISCO 2113: puesto 73->104 | OAXI 77.6->77.1 | E 0.733->0.712 (puesto E 59->102) | K 0.717->0.687 (puesto K 86->102)
+  19-2031.00: tareas 12->12 (-0 +0); enlaces DWA 15->15 (-0 +0); K tarea media 0.597->0.571; E 0.604->0.574
+  19-2032.00: tareas 16->16 (-0 +0); enlaces DWA 16->16 (-0 +0); K tarea media 0.631->0.627; E 0.563->0.551
+
+=== ISCO 2149: puesto 80->102 | OAXI 76.7->77.2 | E 0.717->0.724 (puesto E 72->81) | K 0.720->0.671 (puesto K 83->121)
+  17-2031.00: tareas 30->30 (-0 +0); enlaces DWA 33->33 (-0 +0); K tarea media 0.678->0.651; E 0.628->0.630
+  17-2111.00: tareas 27->27 (-0 +0); enlaces DWA 33->33 (-0 +0); K tarea media 0.527->0.532; E 0.546->0.549
+  17-2111.02: tareas 14->14 (-0 +0); enlaces DWA 20->20 (-0 +0); K tarea media 0.614->0.622; E 0.616->0.618
+  17-2131.00: tareas 21->21 (-0 +0); enlaces DWA 27->27 (-0 +0); K tarea media 0.564->0.549; E 0.584->0.585
+  17-2161.00: tareas 20->20 (-0 +0); enlaces DWA 22->22 (-0 +0); K tarea media 0.589->0.576; E 0.575->0.584
+  17-2199.03: tareas 21->21 (-0 +0); enlaces DWA 22->22 (-0 +0); K tarea media 0.573->0.560; E 0.616->0.617
+  17-2199.05: tareas 23->23 (-0 +0); enlaces DWA 30->30 (-0 +0); K tarea media 0.641->0.550; E 0.603->0.595
+  17-2199.06: tareas 31->31 (-0 +0); enlaces DWA 35->35 (-0 +0); K tarea media 0.653->0.608; E 0.585->0.584
+  17-2199.07: tareas 26->26 (-0 +0); enlaces DWA 35->35 (-0 +0); K tarea media 0.626->0.528; E 0.573->0.574
+  17-2199.08: tareas 24->24 (-0 +0); enlaces DWA 28->28 (-0 +0); K tarea media 0.665->0.619; E 0.664->0.665
+  17-2199.09: tareas 25->25 (-0 +0); enlaces DWA 28->28 (-0 +0); K tarea media 0.707->0.685; E 0.639->0.628
+  17-2199.10: tareas 16->16 (-0 +0); enlaces DWA 16->16 (-0 +0); K tarea media 0.584->0.547; E 0.528->0.530
+  17-2199.11: tareas 13->13 (-0 +0); enlaces DWA 15->15 (-0 +0); K tarea media 0.572->0.542; E 0.569->0.571
+
+=== ISCO 2161: puesto 119->147 | OAXI 71.5->70.7 | E 0.645->0.652 (puesto E 143->145) | K 0.713->0.638 (puesto K 89->153)
+  17-1011.00: tareas 24->25 (-0 +1); enlaces DWA 25->27 (-0 +2); K tarea media 0.612->0.564; E 0.550->0.554
+
+=== ISCO 9623: puesto 249->271 | OAXI 50.9->48.0 | E 0.476->0.445 (puesto E 263->278) | K 0.502->0.455 (puesto K 228->254)
+  43-5041.00: tareas 12->15 (-0 +3); enlaces DWA 14->22 (-0 +8); K tarea media 0.530->0.525; E 0.565->0.566
+  49-9091.00: tareas 18->18 (-0 +0); enlaces DWA 21->21 (-0 +0); K tarea media 0.476->0.470; E 0.418->0.426
+
+=== ISCO 7313: puesto 296->353 | OAXI 38.4->29.2 | E 0.371->0.280 (puesto E 302->355) | K 0.381->0.294 (puesto K 293->349)
+  51-9071.00: tareas 30->30 (-0 +0); enlaces DWA 43->43 (-0 +0); K tarea media 0.345->0.348; E 0.341->0.342
+  51-9071.06: tareas 14->22 (-0 +8); enlaces DWA 18->37 (-0 +19); K tarea media 0.471->0.373; E 0.485->0.381
+
+=== ISCO 9331: puesto 327->295 | OAXI 33.9->41.0 | E 0.322->0.375 (puesto E 332->305) | K 0.355->0.408 (puesto K 305->281)
+  43-5021.00: tareas 15->16 (-1 +2); enlaces DWA 16->21 (-1 +6); K tarea media 0.540->0.524; E 0.382->0.376
+  53-6032.00: tareas 18->11 (-7 +0); enlaces DWA 22->14 (-8 +0); K tarea media 0.308->0.354; E 0.347->0.364
+
+=== ISCO 7544: puesto 328->291 | OAXI 33.4->42.2 | E 0.331->0.393 (puesto E 328->296) | K 0.329->0.406 (puesto K 318->283)
+  37-1012.00: tareas 28->28 (-0 +0); enlaces DWA 32->32 (-0 +0); K tarea media 0.532->0.540; E 0.482->0.484
+  37-2021.00: tareas 13->14 (-0 +1); enlaces DWA 14->17 (-0 +3); K tarea media 0.373->0.380; E 0.389->0.391
+  37-3012.00: tareas 10->12 (-0 +2); enlaces DWA 12->16 (-0 +4); K tarea media 0.219->0.321; E 0.276->0.341
+
+=== ISCO 9332: puesto 363->314 | OAXI 25.6->36.7 | E 0.263->0.354 (puesto E 359->318) | K 0.257->0.345 (puesto K 370->313)
+  53-6032.00: tareas 18->11 (-7 +0); enlaces DWA 22->14 (-8 +0); K tarea media 0.308->0.354; E 0.347->0.364
+
+=== ISCO 8157: puesto 371->403 | OAXI 24.5->18.2 | E 0.261->0.199 (puesto E 360->399) | K 0.236->0.176 (puesto K 383->408)
+  51-6011.00: tareas 23->32 (-0 +9); enlaces DWA 30->51 (-0 +21); K tarea media 0.230->0.217; E 0.232->0.226
+
+=== ISCO 7234: puesto 375->345 | OAXI 23.9->31.3 | E 0.258->0.305 (puesto E 362->343) | K 0.225->0.300 (puesto K 390->345)
+  49-1011.00: tareas 22->22 (-0 +0); enlaces DWA 27->27 (-0 +0); K tarea media 0.610->0.609; E 0.601->0.601
+  49-3091.00: tareas 14->18 (-0 +4); enlaces DWA 16->26 (-0 +10); K tarea media 0.229->0.261; E 0.268->0.268
