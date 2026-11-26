@@ -1,4 +1,4 @@
-# ITEA Framework — Index of Transformation and Algorithmic Expropriability
+# ITEA Framework — task-level codifiability and generative-AI exposure, from O\*NET to ISCO-08
 
 🌐 **English** · [Español](README_ES.md) · [Português](README_PT.md) · [中文](README_ZH.md)
 
@@ -8,13 +8,15 @@
 [![Version](https://img.shields.io/badge/Version-4.1.0-blue)]()
 [![tests](https://github.com/Aval22/ITEA/actions/workflows/tests.yml/badge.svg)](https://github.com/Aval22/ITEA/actions/workflows/tests.yml)
 
-> **A multidimensional framework for measuring occupational algorithmic expropriability under the Agentic AI regime.**
+> **An open framework that grades every O\*NET task on codifiability and generative-AI exposure, and carries the scores to ISCO-08.**
 
 ---
 
 ## What is ITEA?
 
-ITEA measures **algorithmic expropriability** — the surface of human knowledge that AI can codify and capture from work. Its distinctive move is to separate what can be *measured* (a potential: **expropriability** = exposure × codifiability) from the *normative event* it enables — the transfer of the worker's **sovereignty** over the exploitation of that knowledge — and from its two consequences: the firm's **appropriation** of value and the **dilution** of market exclusivity. This layered view — a worker still *possesses* what she knows (non-rival), but may lose the *right to decide* how it is exploited — is what distinguishes ITEA from a single exposure score.
+ITEA grades each O\*NET task statement on two separate constructs: the **codifiability** of the knowledge the task uses (K), meaning how far it can be written down as rules, procedures or data, and its **exposure** to generative AI (E). It carries any task-level score through O\*NET work activities to occupations and on to the 428 ISCO-08 unit groups behind European labour statistics, and reports a composite index (OAXI-EU) with a Monte Carlo uncertainty band.
+
+*Name history.* Up to v4.1 the acronym was expanded as "Index of Transformation and Algorithmic Expropriability". From v4.2 the framework is described by what it measures. The names of the legacy v3.0 indicators below are kept for reproducibility.
 
 > **Understand the reasoning:** [The research narrative and the *why* of each decision](docs/ITEA_Relato_y_Decisiones.html) · [Data guide and glossary](docs/ITEA_Guia_Datos_y_Glosario.html)
 
@@ -298,4 +300,4 @@ Email: aval@epistemica.eu
 
 ---
 
-*ITEA Framework v4.0 — Making algorithmic expropriability measurable, multidimensional, and actionable.*
+*ITEA Framework — reproducible task-level measures of codifiability and generative-AI exposure.*

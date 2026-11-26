@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "itea-framework"
 version = "4.1.0"
-description = "Occupational exposure and algorithmic-expropriability indices on O*NET and ISCO-08/ESCO"
+description = "Task-level codifiability and generative-AI exposure indices on O*NET and ISCO-08/ESCO"
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Alberto García-Lluis Valencia", email = "aval@epistemica.eu" }]

@@ -1,4 +1,4 @@
-# ITEA Framework — Índice de Transformación y Expropiabilidad Algorítmica
+# ITEA Framework — codificabilidad y exposición a la IA generativa por tarea, de O\*NET a ISCO-08
 
 🌐 [English](README.md) · **Español** · [Português](README_PT.md) · [中文](README_ZH.md)
 
@@ -7,17 +7,19 @@
 [![O*NET](https://img.shields.io/badge/O*NET-30.2-green)]()
 [![Version](https://img.shields.io/badge/Version-4.0.0-blue)]()
 
-> **Un framework multidimensional para medir la expropiabilidad algorítmica ocupacional bajo el régimen de IA Agentic.**
+> **Un marco abierto que gradúa cada tarea de O\*NET en codificabilidad y exposición a la IA generativa, y lleva las puntuaciones a ISCO-08.**
 
 ---
 
 ## ¿Qué es ITEA?
 
-ITEA mide la **expropiabilidad algorítmica**: la superficie del conocimiento humano que la IA puede codificar y capturar del trabajo. Su aportación distintiva es separar lo que se puede *medir* (un potencial: **expropiabilidad** = exposición × codificabilidad) del *evento normativo* que habilita —la transferencia de la **soberanía** del trabajador sobre la explotación de ese saber— y de sus dos consecuencias: la **apropiación** del valor por la firma y la **dilución** de la exclusividad de mercado. Esta mirada por capas —el trabajador sigue *poseyendo* lo que sabe (no rival), pero puede perder el *derecho a decidir* cómo se explota— es lo que distingue a ITEA de una simple cifra de exposición.
+ITEA gradúa cada enunciado de tarea de O\*NET en dos constructos separados: la **codificabilidad** del conocimiento que usa la tarea (K), es decir, cuánto se puede escribir como reglas, procedimientos o datos, y su **exposición** a la IA generativa (E). Lleva cualquier puntuación por tarea, a través de las actividades de trabajo de O\*NET, a las ocupaciones y a los 428 grupos primarios de ISCO-08 de la estadística laboral europea, y publica un índice compuesto (OAXI-EU) con una banda de incertidumbre de Monte Carlo.
+
+*Historia del nombre.* Hasta la v4.1 la sigla se desarrollaba como «Índice de Transformación y Expropiabilidad Algorítmica». Desde la v4.2 el marco se describe por lo que mide. Los nombres de los indicadores heredados de la v3.0 se mantienen más abajo por reproducibilidad.
 
 > **Entender el porqué:** [El relato de la investigación y la justificación de cada decisión](docs/ITEA_Relato_y_Decisiones.html) · [Guía de datos y glosario](docs/ITEA_Guia_Datos_y_Glosario.html)
 
-El Framework ITEA (v3.0) lo implementa con diez indicadores complementarios que cubren 1.016 ocupaciones SOC 6-dígitos de O\*NET 30.2, diseñados para medir la expropiabilidad algorítmica ocupacional en el régimen de IA Agentic — distinto pero complementario a los índices de automatización a nivel de tarea de la tradición Frey-Osborne (2017) o medidas de exposición basadas en habilidades como el benchmark AIOE de Felten, Raj y Seamans (2021).
+El Framework ITEA (v3.0) lo implementa con diez indicadores complementarios que cubren 1.016 ocupaciones SOC 6-dígitos de O\*NET 30.2, diseñados para medir la exposición ocupacional a la IA — distinto pero complementario a los índices de automatización a nivel de tarea de la tradición Frey-Osborne (2017) o medidas de exposición basadas en habilidades como el benchmark AIOE de Felten, Raj y Seamans (2021).
 
 Validación convergente externa frente al benchmark AIOE sobre 769 ocupaciones SOC 6-dígitos comunes: **r(OAEI v3.0+, AIOE) = 0,797**.
 
@@ -133,4 +135,4 @@ df['ITEA_v30_check'] = itea_v3(df['EAC'], df['EIG'], df['EIA'])
 
 **Alberto García-Lluis Valencia** · Universidad Rey Juan Carlos · ORCID: [0009-0003-1438-1633](https://orcid.org/0009-0003-1438-1633) · alb.valencia@gmail.com
 
-*ITEA Framework v3.0 — Hacer la expropiabilidad algorítmica medible, multidimensional y accionable.*
+*ITEA Framework — medidas reproducibles de codificabilidad y exposición a la IA generativa por tarea.*

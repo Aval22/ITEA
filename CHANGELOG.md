@@ -6,6 +6,50 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Unreleased] — 4.2.0 (in preparation)
+
+Version 4.2 rebuilds ITEA on **O\*NET 31.0** (August 2026). Work in progress;
+nothing below is released yet.
+
+### Changed
+
+- **O\*NET 31.0 is the default source.** `itea fetch` downloads the official
+  CSV edition (`db_31_0_csv.zip`, SHA-256 verified); `itea build-eu` takes
+  `--onet-release 31.0|30.2`. The 30.2 text edition is still supported, so the
+  published 4.0 and 4.1 tables can be rebuilt (`fetch(release="30.2")`, or
+  `ITEA_ONET_RELEASE=30.2` for the scripts).
+- New module `itea.onet`: one reader for both releases that returns every
+  table in the 30.2 shape. It maps the reorganised 31.0 content model:
+  `Skills` → essential + transferable skills; `DWA Reference` →
+  `gwas_to_iwas_to_dwas` (new DWA codes); `Technology Skills` →
+  `software_skills` (content model 2.E instead of UNSPSC); `Education,
+  Training, and Experience` → `education` + `training_and_experience`.
+- Layer T: `Tools Used` is no longer published by O\*NET, so the technology
+  inventory on 31.0 holds software only.
+- Grading layers 2 and 3 keep one cache per O\*NET release; layer 3 can reuse
+  the scores of unchanged task texts (`--reuse-release`) and verifies the
+  reuse on a re-scored random sample.
+
+### Known limitations
+
+- **K1 follows O\*NET's classification of activities.** O\*NET 31.0 moves
+  17 intermediate work activities (117 DWAs) to a different generalized work
+  activity; for example, engineering design activities move from *Thinking
+  Creatively* to *Drafting, Laying Out, and Specifying Technical Devices*.
+  K1 is computed per GWA, so it changes in 1,176 unchanged tasks. ITEA 4.2
+  uses the official 31.0 mapping (decision D70). Sensitivity: with the 30.2
+  mapping, the rank correlation with 4.1 rises from 0.998 to 0.999 and five
+  engineering groups (ISCO 2113, 2142, 2145, 2149, 2161) no longer move by
+  more than 20 places.
+
+### Data
+
+- O\*NET 31.0 against 30.2: the same 1,016 occupations; 18,838 tasks
+  (18,704 unchanged, 92 removed, 134 new in 67 occupations); 24,087
+  task–DWA links; the same 2,087 DWAs under new codes.
+
+---
+
 ## [4.1.0] — 2026-10-23
 
 First release of the 4.x line. It includes the European layer (OAXI-EU,

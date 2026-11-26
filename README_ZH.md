@@ -1,4 +1,6 @@
-# ITEA 框架 — 转型与算法可剥夺性指数
+# ITEA 框架 — 从 O\*NET 到 ISCO-08 的任务级可编码性与生成式 AI 暴露度
+
+*名称沿革：*在 v4.1 及之前，缩写展开为“转型与算法可剥夺性指数”；自 v4.2 起，本框架以其测量内容来描述。
 
 🌐 [English](README.md) · [Español](README_ES.md) · [Português](README_PT.md) · **中文**
 
@@ -6,7 +8,7 @@
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/Version-4.0.0-blue)]()
 
-> **一个多维框架，用于衡量在 Agentic AI 体制下的职业算法可剥夺性。**
+> **一个开放框架：对每项 O\*NET 任务评定可编码性与生成式 AI 暴露度，并将得分映射到 ISCO-08。**
 
 
 > **v4.0（OAXI-EU，ISCO-08）与 v4.1（`itea.grading`，开发中）：** 请参阅[英文 README](README.md)。
@@ -15,7 +17,7 @@
 
 ## 什么是 ITEA v3.0？
 
-ITEA 框架提供十个互补指标，涵盖来自 O\*NET 30.2 的 1,016 个 SOC 6 位职业，旨在衡量 Agentic AI 体制下的职业算法可剥夺性——与 Frey-Osborne (2017) 传统的任务级自动化指数或 Felten、Raj 和 Seamans (2021) 的 AIOE 基准等基于能力的暴露衡量不同但互补。
+ITEA 框架提供十个互补指标，涵盖来自 O\*NET 30.2 的 1,016 个 SOC 6 位职业，旨在衡量职业的 AI 暴露度——与 Frey-Osborne (2017) 传统的任务级自动化指数或 Felten、Raj 和 Seamans (2021) 的 AIOE 基准等基于能力的暴露衡量不同但互补。
 
 针对 AIOE 基准的外部收敛验证，覆盖 769 个共同的 SOC 6 位职业：**r(OAEI v3.0+, AIOE) = 0.797**。
 
@@ -107,4 +109,4 @@ df['ITEA_v30'] = itea_v3(df['EAC'], df['EIG'], df['EIA'])
 
 **Alberto García-Lluis Valencia** · Universidad Rey Juan Carlos · ORCID: [0009-0003-1438-1633](https://orcid.org/0009-0003-1438-1633) · alb.valencia@gmail.com
 
-*ITEA Framework v3.0 — 让算法剥夺变得可衡量、多维和可操作。*
+*ITEA Framework — 可复现的任务级可编码性与生成式 AI 暴露度测量。*

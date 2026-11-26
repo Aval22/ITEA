@@ -128,3 +128,8 @@ docs/ITEA_Guia_Datos_y_Glosario.pdf
 # Office lock files and generated paper documents
 ~$*
 paper/*.docx
+
+# Local databases, caches and presentations (not published)
+*.sqlite
+pytest-cache-files-*/
+presentaciones/

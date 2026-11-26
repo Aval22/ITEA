@@ -1,4 +1,6 @@
-# ITEA Framework — Índice de Transformação e Expropriabilidade Algorítmica
+# ITEA Framework — codificabilidade e exposição à IA generativa por tarefa, do O\*NET à ISCO-08
+
+*Histórico do nome:* até à v4.1 a sigla desenvolvia-se como «Índice de Transformação e Expropriabilidade Algorítmica»; a partir da v4.2 o framework descreve-se pelo que mede.
 
 🌐 [English](README.md) · [Español](README_ES.md) · **Português** · [中文](README_ZH.md)
 
@@ -6,7 +8,7 @@
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/Version-4.0.0-blue)]()
 
-> **Um framework multidimensional para medir a expropriabilidade algorítmica ocupacional sob o regime de IA Agentic.**
+> **Um framework aberto que classifica cada tarefa do O\*NET em codificabilidade e exposição à IA generativa e leva as pontuações à ISCO-08.**
 
 
 > **v4.0 (OAXI-EU, ISCO-08) e v4.1 (`itea.grading`, em desenvolvimento):** ver o [README em inglês](README.md).
@@ -15,7 +17,7 @@
 
 ## O que é ITEA v3.0?
 
-O Framework ITEA fornece dez indicadores complementares cobrindo 1.016 ocupações SOC 6-dígitos do O\*NET 30.2, projetados para medir a expropriabilidade algorítmica ocupacional no regime de IA Agentic — distinto mas complementar aos índices de automação ao nível da tarefa da tradição Frey-Osborne (2017) ou medidas de exposição baseadas em habilidades como o benchmark AIOE de Felten, Raj e Seamans (2021).
+O Framework ITEA fornece dez indicadores complementares cobrindo 1.016 ocupações SOC 6-dígitos do O\*NET 30.2, projetados para medir a exposição ocupacional à IA — distinto mas complementar aos índices de automação ao nível da tarefa da tradição Frey-Osborne (2017) ou medidas de exposição baseadas em habilidades como o benchmark AIOE de Felten, Raj e Seamans (2021).
 
 Validação convergente externa contra o benchmark AIOE sobre 769 ocupações SOC 6-dígitos comuns: **r(OAEI v3.0+, AIOE) = 0,797**.
 
@@ -107,4 +109,4 @@ df['ITEA_v30'] = itea_v3(df['EAC'], df['EIG'], df['EIA'])
 
 **Alberto García-Lluis Valencia** · Universidad Rey Juan Carlos · ORCID: [0009-0003-1438-1633](https://orcid.org/0009-0003-1438-1633) · alb.valencia@gmail.com
 
-*ITEA Framework v3.0 — Tornar a expropriabilidade algorítmica mensurável, multidimensional e acionável.*
+*ITEA Framework — medidas reprodutíveis de codificabilidade e exposição à IA generativa por tarefa.*

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
-title: "ITEA Framework: Occupational Exposure and Algorithmic-Expropriability Indices on O*NET and ISCO-08"
+title: "ITEA Framework: Task-Level Codifiability and Generative-AI Exposure Indices on O*NET and ISCO-08"
 version: "4.1.0"
 date-released: "2026-10-23"
 authors:
@@ -34,16 +34,16 @@ keywords:
   - "automation"
   - "Agentic AI"
   - "occupational exposure"
-  - "algorithmic expropriation"
+  - "codifiability"
   - "psychometric validation"
   - "O*NET"
   - "ISCO-08"
   - "ESCO"
   - "Felten Raj Seamans AIOE"
 abstract: >-
-  ITEA measures occupational algorithmic expropriability: the extent to which
-  the knowledge used in an occupation is both exposed to generative AI and
-  codifiable into firm-owned systems. Version 4.0 adds OAXI-EU, built from
+  ITEA grades every O*NET task on two separate constructs, the codifiability
+  of the knowledge it uses and its exposure to generative AI, and carries the
+  scores to occupations and to ISCO-08. Version 4.0 adds OAXI-EU, built from
   47,810 graded O*NET tasks rolled up to work activities and mapped to 428
   ISCO-08 unit groups through the official BLS crosswalks, so that the index
   can be used with ESCO and European labour statistics. It converges with the
@@ -66,7 +66,7 @@ references:
         given-names: "Alberto"
     year: 2026
     doi: 10.5281/zenodo.20081795
-    notes: "Paper 8B — theoretical extension addressing the algorithmic-expropriation externality via tokenised residual rights."
+    notes: "Paper 8B — theoretical extension (working paper)."
   - type: article
     title: "The MBB Triad as Limit Case of Algorithmic Expropriation: Proprietary Agentic AI, Knowledge Capture, and the Failure of the Up-or-Out Contract"
     authors:
