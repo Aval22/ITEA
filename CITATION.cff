@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "ITEA Framework: Task-Level Codifiability and Generative-AI Exposure Indices on O*NET and ISCO-08"
-version: "4.1.0"
-date-released: "2026-10-23"
+version: "4.2.0"
+date-released: "2026-11-26"
 authors:
   - family-names: "García-Lluis Valencia"
     given-names: "Alberto"

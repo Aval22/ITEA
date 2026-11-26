@@ -4,8 +4,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23604652.svg)](https://doi.org/10.5281/zenodo.23604652)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![O*NET](https://img.shields.io/badge/O*NET-30.2-green)]()
-[![Version](https://img.shields.io/badge/Version-4.1.0-blue)]()
+[![O*NET](https://img.shields.io/badge/O*NET-31.0-green)]()
+[![Version](https://img.shields.io/badge/Version-4.2.0-blue)]()
 [![tests](https://github.com/Aval22/ITEA/actions/workflows/tests.yml/badge.svg)](https://github.com/Aval22/ITEA/actions/workflows/tests.yml)
 
 > **An open framework that grades every O\*NET task on codifiability and generative-AI exposure, and carries the scores to ISCO-08.**
