@@ -19,6 +19,8 @@ import os
 import numpy as np
 import pandas as pd
 
+from itea.onet import CURRENT, onet_dir, read as onet_read
+
 import itea
 from itea.axi import load_onet
 from itea.crosswalk import build_crosswalk
@@ -55,8 +57,9 @@ def main() -> None:
     ap.add_argument("--out", default="v4.0/outputs/grading")
     ap.add_argument("--legacy", default="v4.0/outputs/oaxi_eu.csv")
     ap.add_argument("--draws", type=int, default=1000)
+    ap.add_argument("--tag", default="v41", help="suffix of the output files and version label (v42 for ITEA 4.2 on O*NET 31.0)")
     a = ap.parse_args()
-    onet = os.path.join(a.external, "db_30_2_text")
+    onet = onet_dir(a.external)
     key = ["SOC", "TaskID"]
 
     t = (pd.read_csv(os.path.join(a.out, "task_prior_structural.csv"), dtype={"TaskID": str})
@@ -69,7 +72,7 @@ def main() -> None:
     # central task grades
     t["K"] = composite(t, k_cols)
     t["E"] = composite(t, e_cols)
-    t[key + ["K", "E"] + k_cols + e_cols].round(4).to_csv(os.path.join(a.out, "task_grades_v41.csv"), index=False)
+    t[key + ["K", "E"] + k_cols + e_cols].round(4).to_csv(os.path.join(a.out, f"task_grades_{a.tag}.csv"), index=False)
 
     # occupation-level means of every normalised component (the roll-up is linear,
     # so a weighted composite of these means equals the roll-up of the composite)
@@ -109,7 +112,7 @@ def main() -> None:
                                rank_p95=("rank", lambda x: x.quantile(.95)))
     idx = idx.merge(q.reset_index(), on="isco", how="left")
     idx["rank"] = idx["OAXI_EU"].rank(ascending=False)
-    idx.round(4).to_csv(os.path.join(a.out, "oaxi_eu_v41.csv"), index=False)
+    idx.round(4).to_csv(os.path.join(a.out, f"oaxi_eu_{a.tag}.csv"), index=False)
 
     # sensitivity of each ISCO group's rank to each method choice (first order), averaged
     sp = pd.DataFrame(specs)
@@ -130,7 +133,7 @@ def main() -> None:
     legacy = pd.read_csv(a.legacy, dtype={"isco": str, "isco3": str})
 
     meta = {
-        "index": "OAXI-EU", "version": "4.1 (built from itea.grading)", "built": datetime.date.today().isoformat(),
+        "index": "OAXI-EU", "version": f"{a.tag[1]}.{a.tag[2:]} (built from itea.grading)", "onet_release": CURRENT, "built": datetime.date.today().isoformat(),
         "components": {"K": k_cols, "E": e_cols, "entered_because": why}, "kappa": KAPPA,
         "n_tasks": int(len(t)), "n_isco": int(len(idx)), "monte_carlo": {"draws": a.draws, "seed": SEED},
         "H18_E_vs_eloundou": h18, "H18_supported": h18["r"] > 0.40,
@@ -140,7 +143,7 @@ def main() -> None:
         "convergence_jrc145832_not_independent": convergence(idx, itea.jrc_benchmark()),
         "agreement_with_v40_axi": compare(idx, legacy),
     }
-    json.dump(meta, open(os.path.join(a.out, "oaxi_eu_v41.meta.json"), "w"), indent=2)
+    json.dump(meta, open(os.path.join(a.out, f"oaxi_eu_{a.tag}.meta.json"), "w"), indent=2)
     print(json.dumps(meta, indent=2))
 
 

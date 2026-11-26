@@ -21,6 +21,8 @@ import os
 import numpy as np
 import pandas as pd
 
+from itea.onet import read as onet_read
+
 # Eloundou et al. rubric: E1 = direct exposure, E2 = exposure with complementary
 # tools, E0 = none. beta = E1 + 0.5·E2 is their headline measure.
 ELOUNDOU_BETA = {"E0": 0.0, "E2": 0.5, "E1": 1.0}
@@ -55,19 +57,19 @@ def task_content_indices(onet_dir: str) -> pd.DataFrame:
     Each element is standardised across occupations; an index is the mean of
     its (signed) standardised elements.
     """
-    wc = pd.read_csv(os.path.join(onet_dir, "Work Context.txt"), sep="\t", dtype=str)
+    wc = onet_read(onet_dir, "Work Context")
     wc = wc[(wc["Scale ID"] == "CX") & wc["Element ID"].isin(ROUTINE_COGNITIVE)]
     wc = wc.assign(v=pd.to_numeric(wc["Data Value"])).pivot_table(
         index="O*NET-SOC Code", columns="Element ID", values="v")
     rc = sum(sign * _standardise(wc[e]) for e, sign in ROUTINE_COGNITIVE.items()) / len(ROUTINE_COGNITIVE)
 
-    wa = pd.read_csv(os.path.join(onet_dir, "Work Activities.txt"), sep="\t", dtype=str)
+    wa = onet_read(onet_dir, "Work Activities")
     wa = wa[(wa["Scale ID"] == "IM") & wa["Element ID"].isin(NONROUTINE_ANALYTICAL)]
     wa = wa.assign(v=pd.to_numeric(wa["Data Value"])).pivot_table(
         index="O*NET-SOC Code", columns="Element ID", values="v")
     nra = sum(_standardise(wa[e]) for e in NONROUTINE_ANALYTICAL) / len(NONROUTINE_ANALYTICAL)
 
-    jz = pd.read_csv(os.path.join(onet_dir, "Job Zones.txt"), sep="\t", dtype=str)
+    jz = onet_read(onet_dir, "Job Zones")
     jz = jz.set_index("O*NET-SOC Code")["Job Zone"].astype(float)
 
     out = pd.DataFrame({"routine_cognitive": rc, "nonroutine_analytical": nra}).join(jz.rename("job_zone"), how="outer")

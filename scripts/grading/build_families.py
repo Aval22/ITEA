@@ -20,6 +20,8 @@ import os
 import numpy as np
 import pandas as pd
 
+from itea.onet import onet_dir, read as onet_read
+
 from itea.grading.families import (FAM, TYPES, adoption_by_family, attach, perturb_rules,
                                    surface_by_family, task_gwa_links, task_vectors)
 
@@ -35,14 +37,14 @@ def main():
     ap.add_argument("--no-eurostat", action="store_true")
     a = ap.parse_args()
 
-    onet = os.path.join(a.external, "db_30_2_text")
+    onet = onet_dir(a.external)
     links = task_gwa_links(onet)
     vec = task_vectors(links)
     grades = pd.read_csv(a.grades, dtype={"TaskID": str})
     t = attach(grades, vec)
 
     # task importance (IM), normalised within occupation; no employment weights here
-    tr = pd.read_csv(os.path.join(onet, "Task Ratings.txt"), sep="\t", dtype={"Task ID": str})
+    tr = onet_read(onet, "Task Ratings")
     im = tr[tr["Scale ID"] == "IM"].rename(columns={"O*NET-SOC Code": "SOC", "Task ID": "TaskID", "Data Value": "IM"})
     t = t.merge(im[["SOC", "TaskID", "IM"]], on=["SOC", "TaskID"], how="left")
     t["w"] = t.IM.fillna(t.groupby("SOC").IM.transform("mean")).fillna(1.0)

@@ -78,7 +78,8 @@ def test_published_table_is_well_formed():
                     reason="external inputs not fetched (run `itea fetch`)")
 def test_reproduces_published_table(tmp_path):
     from itea.cli import main
-    main(["build-eu", "--external", EXTERNAL, "--out", str(tmp_path)])   # packaged AXI grades
+    # packaged AXI grades on O*NET 30.2, the release the published table was built on
+    main(["build-eu", "--external", EXTERNAL, "--out", str(tmp_path), "--onet-release", "30.2"])
     new = pd.read_csv(tmp_path / "oaxi_eu.csv", dtype={"isco": str}).set_index("isco")
     old = pd.read_csv(PUBLISHED, dtype={"isco": str}).set_index("isco")
     assert new.index.equals(old.index)

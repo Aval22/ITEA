@@ -13,6 +13,8 @@ import os
 
 import pandas as pd
 
+from itea.onet import onet_dir, read as onet_read
+
 from itea.grading.structural import task_links, within_share
 from itea.grading.validation import (bootstrap_corr, bootstrap_partial_corr,
                                      eloundou_labels, task_content_indices)
@@ -23,7 +25,7 @@ def main() -> None:
     ap.add_argument("--external", default="data/external")
     ap.add_argument("--out", default="v4.0/outputs/grading")
     a = ap.parse_args()
-    onet = os.path.join(a.external, "db_30_2_text")
+    onet = onet_dir(a.external)
     key = ["SOC", "TaskID"]
 
     t = (pd.read_csv(os.path.join(a.out, "task_prior_structural.csv"), dtype={"TaskID": str})

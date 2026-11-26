@@ -18,6 +18,8 @@ import os
 import numpy as np
 import pandas as pd
 
+from itea.onet import read as onet_read
+
 from itea.grading.families import FAM
 
 SECTOR_LEVEL = {"22", "23", "48-49", "55", "72"}
@@ -72,7 +74,7 @@ def main():
     fam = pd.read_csv(a.families, dtype={"TaskID": str})
     if "w" not in fam:
         onet = a.onet or "ITEA-EU_Datos/02_ONET_30.2/db_30_2_text"
-        tr = pd.read_csv(os.path.join(onet, "Task Ratings.txt"), sep="\t", dtype={"Task ID": str})
+        tr = onet_read(onet, "Task Ratings")
         im = tr[tr["Scale ID"] == "IM"].rename(columns={"O*NET-SOC Code": "SOC", "Task ID": "TaskID", "Data Value": "IM"})
         fam = fam.merge(im[["SOC", "TaskID", "IM"]], on=["SOC", "TaskID"], how="left")
         fam["w"] = fam.IM.fillna(fam.groupby("SOC").IM.transform("mean")).fillna(1.0)

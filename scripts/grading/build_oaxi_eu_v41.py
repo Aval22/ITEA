@@ -20,6 +20,8 @@ import os
 
 import pandas as pd
 
+from itea.onet import onet_dir, read as onet_read
+
 import itea
 from itea.crosswalk import build_crosswalk
 from itea.fetch import SOURCES
@@ -42,7 +44,7 @@ def main() -> None:
     ap.add_argument("--out", default="v4.0/outputs/grading")
     a = ap.parse_args()
 
-    onet = os.path.join(a.external, "db_30_2_text")
+    onet = onet_dir(a.external)
     cw = build_crosswalk(os.path.join(a.external, SOURCES["isco_soc"]["file"]),
                          os.path.join(a.external, SOURCES["soc_2010_2018"]["file"]))
     grades = pd.read_csv(a.grades, dtype={"TaskID": str})

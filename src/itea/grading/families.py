@@ -19,6 +19,8 @@ import os
 import numpy as np
 import pandas as pd
 
+from itea.onet import read as onet_read
+
 FAMILIES = {
     "F1": ("Text analysis", "E_AI_TTM"),
     "F2": ("Language or code generation", "E_AI_TNLG"),
@@ -129,8 +131,8 @@ def task_type_of(gwa: str) -> str | None:
 
 def task_gwa_links(onet_dir: str) -> pd.DataFrame:
     """(O*NET-SOC Code, Task ID, GWA) for every task–DWA link in O*NET."""
-    td = pd.read_csv(os.path.join(onet_dir, "Tasks to DWAs.txt"), sep="\t", dtype=str)
-    dr = pd.read_csv(os.path.join(onet_dir, "DWA Reference.txt"), sep="\t", dtype=str)
+    td = onet_read(onet_dir, "Tasks to DWAs")
+    dr = onet_read(onet_dir, "DWA Reference")
     out = td.merge(dr[["DWA ID", "Element ID"]], on="DWA ID", how="left")
     return out.rename(columns={"Element ID": "GWA"})[["O*NET-SOC Code", "Task ID", "GWA"]]
 

@@ -6,6 +6,13 @@ tools and equipment ("Tools Used") its workers use, coded to UNSPSC commodity
 classes and flagged as "Hot Technology" or "In Demand". This module builds
 the inventory that the vendor-capability corpus (layer T) is collected for;
 it does not grade tasks by itself.
+
+O*NET 31.0 (ITEA 4.2) changes the source: software moves to "Software
+Skills", classified by the content-model categories 2.E (134 categories in
+17 groups) instead of UNSPSC, and "Tools Used" is no longer published, so
+the inventory holds software only. The columns keep their 4.1 names for
+compatibility: on 31.0, `unspsc` holds the 2.E element ID and
+`unspsc_title` its name.
 """
 
 from __future__ import annotations
@@ -13,6 +20,8 @@ from __future__ import annotations
 import os
 
 import pandas as pd
+
+from itea.onet import read as onet_read
 
 # Vendors whose products and certification programmes the pilot documents first.
 VENDORS = {
@@ -31,9 +40,9 @@ def inventory(onet_dir: str) -> pd.DataFrame:
     One row per occupation × product: SOC, kind (software/tool), product,
     UNSPSC code and title, hot/in-demand flags and detected vendor.
     """
-    sw = pd.read_csv(os.path.join(onet_dir, "Technology Skills.txt"), sep="\t", dtype=str)
+    sw = onet_read(onet_dir, "Technology Skills")
     sw = sw.assign(kind="software")
-    tl = pd.read_csv(os.path.join(onet_dir, "Tools Used.txt"), sep="\t", dtype=str)
+    tl = onet_read(onet_dir, "Tools Used")
     tl = tl.assign(kind="tool", **{"Hot Technology": "N", "In Demand": "N"})
     inv = pd.concat([sw, tl], ignore_index=True).rename(columns={
         "O*NET-SOC Code": "SOC", "Example": "product", "Commodity Code": "unspsc",

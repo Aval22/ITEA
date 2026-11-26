@@ -16,13 +16,15 @@ import os
 import numpy as np
 import pandas as pd
 
+from itea.onet import read as onet_read
+
 from itea.grading.families import FAM, task_gwa_links
 
 AI_GROUP = ["F1", "F2", "F3", "F4", "F5"]
 
 
 def weights(fam: pd.DataFrame, onet: str) -> pd.DataFrame:
-    tr = pd.read_csv(os.path.join(onet, "Task Ratings.txt"), sep="\t", dtype={"Task ID": str})
+    tr = onet_read(onet, "Task Ratings")
     im = tr[tr["Scale ID"] == "IM"].rename(columns={"O*NET-SOC Code": "SOC", "Task ID": "TaskID", "Data Value": "IM"})
     f = fam.merge(im[["SOC", "TaskID", "IM"]], on=["SOC", "TaskID"], how="left")
     f["w"] = f.IM.fillna(f.groupby("SOC").IM.transform("mean")).fillna(1.0)

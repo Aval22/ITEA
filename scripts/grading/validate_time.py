@@ -17,6 +17,8 @@ import os
 import numpy as np
 import pandas as pd
 
+from itea.onet import read as onet_read
+
 FT_PER_YEAR = {1: 1, 2: 4, 3: 24, 4: 100, 5: 250, 6: 750, 7: 2000}   # category -> occurrences a year (approx.)
 RECURRENCE = {1: "periodic", 2: "periodic", 3: "periodic", 4: "weekly", 5: "daily", 6: "daily", 7: "daily"}
 REG = r"regulat|complian|legislat|\blaws?\b|legal"
@@ -43,7 +45,7 @@ def main():
     rng = np.random.default_rng(20261026)
 
     t = pd.read_csv(a.families, dtype={"TaskID": str})[["SOC", "TaskID", "K", "E", "in_play"]]
-    tr = pd.read_csv(os.path.join(a.onet, "Task Ratings.txt"), sep="\t", dtype={"Task ID": str})
+    tr = onet_read(a.onet, "Task Ratings")
     tr = tr.rename(columns={"O*NET-SOC Code": "SOC", "Task ID": "TaskID"})
     im = tr[tr["Scale ID"] == "IM"][["SOC", "TaskID", "Data Value"]].rename(columns={"Data Value": "IM"})
     rt = tr[tr["Scale ID"] == "RT"][["SOC", "TaskID", "Data Value"]].rename(columns={"Data Value": "RT"})
@@ -66,8 +68,8 @@ def main():
     t["recurrence"] = t.ft_modal.map(RECURRENCE)
 
     # (c) regulatory / market tasks via official DWA titles
-    td = pd.read_csv(os.path.join(a.onet, "Tasks to DWAs.txt"), sep="\t", dtype=str)
-    dr = pd.read_csv(os.path.join(a.onet, "DWA Reference.txt"), sep="\t", dtype=str)
+    td = onet_read(a.onet, "Tasks to DWAs")
+    dr = onet_read(a.onet, "DWA Reference")
     td = td.merge(dr[["DWA ID", "DWA Title"]], on="DWA ID")
     td["reg"] = td["DWA Title"].str.contains(REG, case=False, regex=True)
     td["mkt"] = td["DWA Title"].str.contains(MKT, case=False, regex=True)
@@ -138,7 +140,7 @@ def main():
     res["c_market"] = {"market": pooled(t.mkt), "not_market": pooled(~t.mkt)}
     res["d_relevance"] = {"specialist_RT_lt_50": pooled(t.RT < 50), "common_RT_ge_50": pooled(t.RT >= 50),
                           "no_RT": pooled(t.RT.isna())}
-    em = pd.read_csv(os.path.join(a.onet, "Emerging Tasks.txt"), sep="\t", dtype=str)
+    em = onet_read(a.onet, "Emerging Tasks")
     res["c_emerging_tasks"] = {"n": int(len(em)), "by_category": em.Category.value_counts().to_dict(),
                                "by_soc2_top": em["O*NET-SOC Code"].str[:2].value_counts().head(8).to_dict()}
 

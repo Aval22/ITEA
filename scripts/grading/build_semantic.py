@@ -18,6 +18,8 @@ import time
 import numpy as np
 import pandas as pd
 
+from itea.onet import CURRENT, onet_dir, read as onet_read
+
 from itea.grading.semantic import MODEL, PERCENTILE, TOP_K, embed, esco_concepts, grade, top_k
 
 
@@ -42,13 +44,13 @@ def main() -> None:
     revision = getattr(getattr(model[0], "auto_model", None), "config", None)
     revision = getattr(revision, "_commit_hash", None)
 
-    ts = pd.read_csv(os.path.join(a.external, "db_30_2_text", "Task Statements.txt"), sep="\t", dtype=str)
+    ts = onet_read(onet_dir(a.external), "Task Statements")
     tasks = ts.rename(columns={"O*NET-SOC Code": "SOC", "Task ID": "TaskID"})[["SOC", "TaskID", "Task"]]
     concepts = esco_concepts(a.esco)
 
     os.makedirs(a.cache, exist_ok=True)
     slug = a.model.replace("/", "__")  # the cache is valid only for the model that produced it
-    cache_t = os.path.join(a.cache, f"onet302_tasks.{slug}.npy")
+    cache_t = os.path.join(a.cache, f"onet{CURRENT.replace('.', '')}_tasks.{slug}.npy")  # one cache per O*NET release
     cache_c = os.path.join(a.cache, f"esco121_concepts.{slug}.npy")
     tv = np.load(cache_t) if os.path.exists(cache_t) else embed(tasks["Task"], model)
     cv = np.load(cache_c) if os.path.exists(cache_c) else embed(concepts["text"], model)
@@ -65,7 +67,7 @@ def main() -> None:
     meta = {
         "layer": 2, "built": datetime.date.today().isoformat(), "model": a.model, "model_revision": revision,
         "device": device, "top_k": a.keep or TOP_K, "percentile": 0 if a.keep else PERCENTILE, "similarity_threshold": round(threshold, 4),
-        "n_tasks": int(len(tasks)), "n_concepts": int(len(concepts)),
+        "onet_release": CURRENT, "n_tasks": int(len(tasks)), "n_concepts": int(len(concepts)),
         "n_tasks_without_links": int((grades["n_links"] == 0).sum()), "n_links": int(len(links)),
         "concept_flags": {k: int(concepts[k].sum()) for k in ("social", "manual", "informational")},
         "seconds_embedding": round(t_embed, 1),

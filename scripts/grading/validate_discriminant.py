@@ -11,6 +11,7 @@ import argparse
 import json
 import os
 
+from itea.onet import onet_dir
 from itea.grading.structural import task_prior
 from itea.grading.validation import (bootstrap_corr, bootstrap_partial_corr,
                                      eloundou_labels, task_content_indices)
@@ -23,7 +24,7 @@ def main() -> None:
     ap.add_argument("--external", default="data/external")
     ap.add_argument("--out", default="v4.0/outputs/grading")
     a = ap.parse_args()
-    onet = os.path.join(a.external, "db_30_2_text")
+    onet = onet_dir(a.external)
     os.makedirs(a.out, exist_ok=True)
 
     t = task_prior(onet)

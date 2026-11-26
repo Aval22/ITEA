@@ -13,6 +13,7 @@ import os
 
 import pandas as pd
 
+from itea.onet import onet_dir
 from itea.grading.structural import gwa_scores, task_links, task_prior, within_share
 from itea.grading.validation import bootstrap_corr, eloundou_labels, task_content_indices
 
@@ -22,7 +23,7 @@ def main() -> None:
     ap.add_argument("--external", default="data/external")
     ap.add_argument("--out", default="v4.0/outputs/grading")
     a = ap.parse_args()
-    onet = os.path.join(a.external, "db_30_2_text")
+    onet = onet_dir(a.external)
     os.makedirs(a.out, exist_ok=True)
 
     g = gwa_scores(onet)

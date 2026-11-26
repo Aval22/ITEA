@@ -28,13 +28,15 @@ import os
 import numpy as np
 import pandas as pd
 
+from itea.onet import read as onet_read
+
 COGNITIVE = "1.A.1"
 SYMBOLIC = ("1.A.1.a", "1.A.1.b", "1.A.1.c")  # verbal, idea generation & reasoning, quantitative
 SOCIAL_SKILLS = "2.B.1"
 
 
 def _read(onet_dir: str, name: str) -> pd.DataFrame:
-    return pd.read_csv(os.path.join(onet_dir, f"{name}.txt"), sep="\t", dtype=str)
+    return onet_read(onet_dir, name)
 
 
 def gwa_scores(onet_dir: str, social_weight: float = 1.0) -> pd.DataFrame:
