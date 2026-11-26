@@ -12,6 +12,9 @@ authors:
     email: "aval@epistemica.eu"
 identifiers:
   - type: doi
+    value: 10.5281/zenodo.24565337
+    description: "Version DOI for ITEA Framework v4.2.0"
+  - type: doi
     value: 10.5281/zenodo.23604653
     description: "Version DOI for ITEA Framework v4.1.0"
   - type: doi
