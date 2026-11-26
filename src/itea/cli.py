@@ -18,13 +18,14 @@ from . import __version__
 from .axi import axi_to_occupations, load_axi
 from .crosswalk import build_crosswalk
 from .datasets import axi_path, jrc_benchmark
-from .fetch import SOURCES, fetch, sha256
+from .fetch import ONET_30_2, SOURCES, fetch, sha256
+from .onet import CURRENT, onet_dir as default_onet_dir
 from .oaxi_eu import KAPPA, convergence, oaxi_eu
 
 
 def _build_eu(a) -> None:
     ext = a.external
-    onet_dir = os.path.join(ext, "db_30_2_text")
+    onet_dir = default_onet_dir(ext, a.onet_release)
     if not os.path.isdir(onet_dir):
         raise SystemExit(f"{onet_dir} not found: run `itea fetch --dest {ext}` first.")
     os.makedirs(a.out, exist_ok=True)
@@ -41,9 +42,11 @@ def _build_eu(a) -> None:
     idx.round(4).to_csv(out, index=False)
 
     meta = {"index": "OAXI-EU", "itea_version": __version__, "kappa": a.kappa,
+            "onet_release": a.onet_release or CURRENT,
             "n_onet_soc": int(occ["SOC"].nunique()), "n_isco": int(len(idx)),
             "inputs_sha256": {"axi": sha256(a.axi),
-                              **{k: v["sha256"] for k, v in SOURCES.items()}},
+                              **{k: v["sha256"] for k, v in SOURCES.items()},
+                              **({"onet": ONET_30_2["sha256"]} if a.onet_release == "30.2" else {})},
             "output_sha256": sha256(out)}
     with open(os.path.join(a.out, "oaxi_eu.meta.json"), "w", encoding="utf-8") as f:
         json.dump(meta, f, indent=2)
@@ -63,7 +66,7 @@ def main(argv=None) -> None:
     ap = argparse.ArgumentParser(prog="itea", description=f"ITEA Framework {__version__}")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
-    f = sub.add_parser("fetch", help="download O*NET 30.2 and the BLS crosswalks")
+    f = sub.add_parser("fetch", help="download O*NET (31.0 by default) and the BLS crosswalks")
     f.add_argument("--dest", default="data/external")
 
     b = sub.add_parser("build-eu", help="build OAXI-EU on the ISCO-08 axis")
@@ -71,6 +74,8 @@ def main(argv=None) -> None:
     b.add_argument("--external", default="data/external")
     b.add_argument("--out", default="outputs")
     b.add_argument("--kappa", type=float, default=KAPPA)
+    b.add_argument("--onet-release", default=None, choices=["31.0", "30.2"],
+                   help="O*NET release to read (default 31.0; 30.2 rebuilds the published v4.0/v4.1 tables)")
 
     v = sub.add_parser("validate", help="convergence of an OAXI-EU table with the JRC145832 benchmark")
     v.add_argument("--index", default="outputs/oaxi_eu.csv")

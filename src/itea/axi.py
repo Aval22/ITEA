@@ -20,6 +20,8 @@ import os
 
 import pandas as pd
 
+from itea.onet import read as onet_read
+
 from .rollup import to_activities, to_occupations
 
 # The grade that counts as "high" on each AXI scale.
@@ -65,9 +67,9 @@ def load_onet(onet_dir: str) -> tuple[pd.DataFrame, pd.DataFrame]:
     Returns (task_statements, tasks_to_dwas) with columns renamed to
     SOC, TaskID, Task and SOC, TaskID, DWA_ID respectively.
     """
-    ts = pd.read_csv(os.path.join(onet_dir, "Task Statements.txt"), sep="\t", dtype=str)
+    ts = onet_read(onet_dir, "Task Statements")
     ts = ts.rename(columns={"O*NET-SOC Code": "SOC", "Task ID": "TaskID"})[["SOC", "TaskID", "Task"]]
-    t2d = pd.read_csv(os.path.join(onet_dir, "Tasks to DWAs.txt"), sep="\t", dtype=str)
+    t2d = onet_read(onet_dir, "Tasks to DWAs")
     t2d = t2d.rename(columns={"O*NET-SOC Code": "SOC", "Task ID": "TaskID", "DWA ID": "DWA_ID"})
     return ts, t2d[["SOC", "TaskID", "DWA_ID"]]
 
