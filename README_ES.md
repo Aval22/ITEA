@@ -3,7 +3,7 @@
 🌐 [English](README.md) · **Español** · [Português](README_PT.md) · [中文](README_ZH.md)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19578915.svg)](https://doi.org/10.5281/zenodo.19578915)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: AGPL v3+](https://img.shields.io/badge/License-AGPL_v3%2B-blue.svg)](LICENSE) [![Data: CC BY-NC 4.0](https://img.shields.io/badge/Data-CC_BY--NC_4.0-lightgrey.svg)](LICENSE-DATA)
 [![O*NET](https://img.shields.io/badge/O*NET-30.2-green)]()
 [![Version](https://img.shields.io/badge/Version-4.0.0-blue)]()
 
@@ -130,6 +130,10 @@ df['ITEA_v30_check'] = itea_v3(df['EAC'], df['EIG'], df['EIA'])
 ```
 
 ---
+
+## Licencia
+
+Desde la versión 4.2.1 (27-11-2026), el código se publica con la licencia [GNU AGPL v3.0 o posterior](LICENSE) y los datos producidos por el proyecto con [CC BY-NC 4.0](LICENSE-DATA): uso no comercial citando la fuente; el uso comercial requiere permiso por escrito (aval@epistemica.eu). Los datos completos por tarea se facilitan bajo petición ([DATA_ACCESS.md](DATA_ACCESS.md)). Las copias obtenidas antes de esa fecha conservan sus licencias (MIT y CC BY 4.0). Datos de terceros: ver [NOTICE.md](NOTICE.md).
 
 ## Contacto
 

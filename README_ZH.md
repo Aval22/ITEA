@@ -5,7 +5,7 @@
 🌐 [English](README.md) · [Español](README_ES.md) · [Português](README_PT.md) · **中文**
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19578915.svg)](https://doi.org/10.5281/zenodo.19578915)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: AGPL v3+](https://img.shields.io/badge/License-AGPL_v3%2B-blue.svg)](LICENSE) [![Data: CC BY-NC 4.0](https://img.shields.io/badge/Data-CC_BY--NC_4.0-lightgrey.svg)](LICENSE-DATA)
 [![Version](https://img.shields.io/badge/Version-4.0.0-blue)]()
 
 > **一个开放框架：对每项 O\*NET 任务评定可编码性与生成式 AI 暴露度，并将得分映射到 ISCO-08。**
@@ -104,6 +104,10 @@ df['ITEA_v30'] = itea_v3(df['EAC'], df['EIG'], df['EIA'])
 ```
 
 ---
+
+## 许可
+
+自 4.2.1 版（2026-11-27）起，代码采用 [GNU AGPL v3.0 或更高版本](LICENSE) 许可，项目产生的数据采用 [CC BY-NC 4.0](LICENSE-DATA) 许可：可在注明出处的前提下用于非商业用途；商业用途须获得作者书面许可（aval@epistemica.eu）。完整的任务级数据可应要求提供（见 [DATA_ACCESS.md](DATA_ACCESS.md)）。在此日期之前获得的副本保留其原有许可（MIT 与 CC BY 4.0）。第三方数据见 [NOTICE.md](NOTICE.md)。
 
 ## 联系方式
 

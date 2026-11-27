@@ -6,6 +6,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [4.2.1] — 2026-11-27
+
+### Changed
+
+- **Licences.** Code moves from MIT to the **GNU Affero General Public
+  License v3.0 or later** (`LICENSE`). Data produced by the project move from
+  CC BY 4.0 / MIT to **CC BY-NC 4.0** (`LICENSE-DATA`): non-commercial use with
+  attribution; commercial use requires written permission. Copies obtained
+  before this release keep the licences they were distributed with.
+- **Data access.** Full task-level outputs (task grades, structural and
+  semantic layers, task–ESCO links, task anchors and families) are no longer
+  stored in the repository; they are available on request (`DATA_ACCESS.md`)
+  and can be rebuilt from the public inputs with the open code. A random
+  sample of 500 task grades (seed 20261127) is kept for documentation.
+  Aggregated results, validation summaries and crosswalks stay in the
+  repository.
+- No change to methods or results; all figures of 4.2.0 are unchanged.
+
+---
+
 ## [4.2.0] — 2026-11-26
 
 Version 4.2 rebuilds ITEA on **O\*NET 31.0** (August 2026).

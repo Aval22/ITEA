@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "ITEA Framework: Task-Level Codifiability and Generative-AI Exposure Indices on O*NET and ISCO-08"
-version: "4.2.0"
-date-released: "2026-11-26"
+version: "4.2.1"
+date-released: "2026-11-27"
 authors:
   - family-names: "García-Lluis Valencia"
     given-names: "Alberto"
@@ -31,7 +31,7 @@ identifiers:
     description: "Version DOI for ITEA Framework v1.45 (legacy)"
 repository-code: "https://github.com/Aval22/ITEA"
 url: "https://github.com/Aval22/ITEA"
-license: MIT
+license: AGPL-3.0-or-later
 keywords:
   - "labor economics"
   - "automation"

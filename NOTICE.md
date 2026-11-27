@@ -1,19 +1,22 @@
 # Notices: data licences and attribution
 
-The **code** in this repository is released under the MIT License (`LICENSE`).
-The **data** it ships or downloads carry their own terms:
+From release 4.2.1 (27 November 2026), the **code** in this repository is released under the
+GNU Affero General Public License v3.0 or later (`LICENSE`), and the **data produced by the project**
+under CC BY-NC 4.0 (`LICENSE-DATA`; full task-level outputs on request, see `DATA_ACCESS.md`).
+Copies obtained before that date keep the licences they were distributed with (MIT for code, CC BY 4.0 for data).
+Third-party data carry their own terms:
 
 | Data | Where | Licence | Notes |
 |---|---|---|---|
-| ITEA indicators (v3.0 workbook, v4.0 outputs) | `data/processed/`, `v4.0/outputs/` | MIT | Derived from O\*NET; O\*NET attribution below applies |
-| AXI task grades | `src/itea/data/` | CC BY 4.0 | O\*NET task statements with added grades |
+| ITEA indicators (v3.0 workbook, v4.0 outputs) | `data/processed/`, `v4.0/outputs/` | CC BY-NC 4.0 | Derived from O\*NET; O\*NET attribution below applies |
+| AXI task grades | `src/itea/data/` | CC BY-NC 4.0 (CC BY 4.0 for copies before 4.2.1) | O\*NET task statements (CC BY 4.0) with added grades |
 | JRC145832 Table M.1 (AI exposure 2024, ISCO-3) | `src/itea/data/` | CC BY 4.0, © European Union 2026 | Casas et al. (2026), transcribed from Appendix M |
 | O\*NET 30.2 database | downloaded by `itea fetch` | CC BY 4.0 | Not redistributed here |
 | BLS SOC↔ISCO-08 and SOC 2010↔2018 crosswalks | downloaded by `itea fetch` | U.S. public domain | Not redistributed; derived crosswalk in `v4.0/outputs/` |
 | BLS OEWS wages | `data/processed/` (v3.0 workbook) | U.S. public domain | |
 | AIOE (Felten, Raj & Seamans, 2021) | `data/processed/` (v3.0 workbook) | Authors' academic terms | Used for convergent validation only |
 | ESCO v1.2.1 | research scripts in `v4.0/code/` | CC BY 4.0 | © European Union; not redistributed |
-| Atlas of the alienable frontier (explorer and data) | `docs/atlas/` | CC BY-NC 4.0, © 2026 A. García-Lluis Valencia, Epistémica | Exception to MIT; see `docs/atlas/README.md` |
+| ITEA atlas (explorer and data) | `docs/atlas/` | CC BY-NC 4.0, © 2026 A. García-Lluis Valencia, Epistémica | See `docs/atlas/README.md` |
 
 **Recommended citation** of work using ITEA data: the Zenodo deposit
 (v4.1.0: version DOI 10.5281/zenodo.23604653, concept DOI of the v4.x line 10.5281/zenodo.23604652;

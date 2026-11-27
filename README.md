@@ -3,9 +3,9 @@
 🌐 **English** · [Español](README_ES.md) · [Português](README_PT.md) · [中文](README_ZH.md)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23604652.svg)](https://doi.org/10.5281/zenodo.23604652)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: AGPL v3+](https://img.shields.io/badge/License-AGPL_v3%2B-blue.svg)](LICENSE) [![Data: CC BY-NC 4.0](https://img.shields.io/badge/Data-CC_BY--NC_4.0-lightgrey.svg)](LICENSE-DATA)
 [![O*NET](https://img.shields.io/badge/O*NET-31.0-green)]()
-[![Version](https://img.shields.io/badge/Version-4.2.0-blue)]()
+[![Version](https://img.shields.io/badge/Version-4.2.1-blue)]()
 [![tests](https://github.com/Aval22/ITEA/actions/workflows/tests.yml/badge.svg)](https://github.com/Aval22/ITEA/actions/workflows/tests.yml)
 
 > **An open framework that grades every O\*NET task on codifiability and generative-AI exposure, and carries the scores to ISCO-08.**
@@ -280,7 +280,7 @@ GitHub-native citation metadata is available in [CITATION.cff](CITATION.cff).
 
 ## License
 
-Code released under the [MIT License](LICENSE). Data licences and attributions are listed in [NOTICE.md](NOTICE.md): O\*NET data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (attribution below, **not** public domain); AXI grades CC BY 4.0; BLS data public domain; AIOE used under Felten et al. 2021 terms. Please cite ITEA when you use it (see [Citation](#citation)).
+From release 4.2.1 (27 November 2026), code is released under the [GNU Affero General Public License v3.0 or later](LICENSE) and the data produced by the project under [CC BY-NC 4.0](LICENSE-DATA): non-commercial use with attribution; commercial use requires written permission (aval@epistemica.eu). Full task-level outputs are available on request, see [DATA_ACCESS.md](DATA_ACCESS.md). Copies obtained before that date keep the licences they were distributed with (MIT for code, CC BY 4.0 for data). Third-party data licences and attributions are listed in [NOTICE.md](NOTICE.md): O\*NET data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (attribution below, **not** public domain); BLS data public domain; AIOE used under Felten et al. 2021 terms. Please cite ITEA when you use it (see [Citation](#citation)).
 
 Questions, bug reports and contributions: see [CONTRIBUTING.md](CONTRIBUTING.md).
 

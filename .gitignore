@@ -133,3 +133,16 @@ paper/*.docx
 *.sqlite
 pytest-cache-files-*/
 presentaciones/
+
+# Full task-level outputs (4.2.1+): kept locally, available on request (DATA_ACCESS.md)
+/v4.0/outputs/grading/task_anchors.csv
+/v4.0/outputs/grading/task_esco_links*.csv.gz
+/v4.0/outputs/grading/task_families_v42.csv
+/v4.0/outputs/grading/task_grades_v41.csv
+/v4.0/outputs/grading/task_prior_structural.csv
+/v4.0/outputs/grading/task_semantic*.csv
+/v4.0/outputs/grading_onet31/task_anchors.csv
+/v4.0/outputs/grading_onet31/task_esco_links*.csv.gz
+/v4.0/outputs/grading_onet31/task_grades_v42.csv
+/v4.0/outputs/grading_onet31/task_prior_structural.csv
+/v4.0/outputs/grading_onet31/task_semantic*.csv

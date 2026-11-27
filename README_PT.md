@@ -5,7 +5,7 @@
 🌐 [English](README.md) · [Español](README_ES.md) · **Português** · [中文](README_ZH.md)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19578915.svg)](https://doi.org/10.5281/zenodo.19578915)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: AGPL v3+](https://img.shields.io/badge/License-AGPL_v3%2B-blue.svg)](LICENSE) [![Data: CC BY-NC 4.0](https://img.shields.io/badge/Data-CC_BY--NC_4.0-lightgrey.svg)](LICENSE-DATA)
 [![Version](https://img.shields.io/badge/Version-4.0.0-blue)]()
 
 > **Um framework aberto que classifica cada tarefa do O\*NET em codificabilidade e exposição à IA generativa e leva as pontuações à ISCO-08.**
@@ -104,6 +104,10 @@ df['ITEA_v30'] = itea_v3(df['EAC'], df['EIG'], df['EIA'])
 ```
 
 ---
+
+## Licença
+
+A partir da versão 4.2.1 (27-11-2026), o código é publicado sob a [GNU AGPL v3.0 ou posterior](LICENSE) e os dados produzidos pelo projeto sob [CC BY-NC 4.0](LICENSE-DATA): uso não comercial com atribuição; o uso comercial requer autorização por escrito (aval@epistemica.eu). Os dados completos por tarefa estão disponíveis mediante pedido ([DATA_ACCESS.md](DATA_ACCESS.md)). Cópias obtidas antes dessa data mantêm as suas licenças (MIT e CC BY 4.0). Dados de terceiros: ver [NOTICE.md](NOTICE.md).
 
 ## Contato
 

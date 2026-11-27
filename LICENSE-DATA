@@ -1,0 +1,29 @@
+ITEA Framework — licence for the data produced by the project
+
+Copyright (C) 2024-2026 Alberto García-Lluis Valencia (Epistémica Research & Strategy)
+
+From release 4.2.1 (27 November 2026), the data produced by this project
+(task-level grades, indices, derived tables and other outputs in
+`data/processed/`, `v4.0/outputs/`, `src/itea/data/axi_task_grades.csv.gz`
+and the atlas in `docs/atlas/`) are licensed under the
+
+    Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+    https://creativecommons.org/licenses/by-nc/4.0/
+    Legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+You may share and adapt the data for non-commercial purposes, giving
+appropriate credit (see CITATION.cff). Commercial use requires written
+permission from the author: aval@epistemica.eu.
+
+Full task-level outputs of release 4.2.1 and later are not stored in this
+repository; they are available on request (see DATA_ACCESS.md).
+
+Copies obtained before 27 November 2026 remain under the licences they were
+distributed with (MIT for code, CC BY 4.0 for data); those licences cannot be
+withdrawn.
+
+Third-party data keep their own licences (see NOTICE.md): O*NET (CC BY 4.0,
+USDOL/ETA), ESCO (CC BY 4.0, © European Union), BLS (U.S. public domain),
+JRC145832 (CC BY 4.0, © European Union), AIOE (authors' academic terms).
+Where a file combines third-party material with ITEA data, the third-party
+material remains available under its own licence.

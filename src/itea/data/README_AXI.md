@@ -80,7 +80,7 @@ Activities it performs (see `src/itea/axi.py`).
 
 ## Licence and attribution
 
-Released under **CC BY 4.0**. The task statements are from the O\*NET
+From release 4.2.1 (27 November 2026), the grades are released under **CC BY-NC 4.0** (see `LICENSE-DATA`); copies obtained earlier remain under CC BY 4.0. The task statements are from the O\*NET
 database by the U.S. Department of Labor, Employment and Training
 Administration (USDOL/ETA), used under CC BY 4.0 and modified here (grades
 added). O\*NET® is a trademark of USDOL/ETA, which has not approved,
