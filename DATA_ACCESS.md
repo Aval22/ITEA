@@ -1,8 +1,11 @@
 # Data access
 
-**Code** is open (AGPL-3.0-or-later, `LICENSE`). Anyone can rebuild every ITEA
-table from the public inputs: `itea fetch` downloads O\*NET, ESCO and the BLS
-crosswalks, and `itea build-eu` and the grading scripts reproduce the outputs.
+**Code** is open (AGPL-3.0-or-later, `LICENSE`). `itea fetch` downloads O\*NET
+and the BLS crosswalks; ESCO v1.2.1 must be downloaded separately from the ESCO
+portal. The grading code that produced the task-level outputs is in
+`src/itea/grading/` and `scripts/grading/`; a single command that rebuilds
+release 4.2 end to end is not yet provided (`itea build-eu` rebuilds the
+v4.0 tables).
 
 **Full task-level outputs** of release 4.2.1 and later (for example the
 18,838 task grades on O\*NET 31.0, the semantic and structural layers, and the

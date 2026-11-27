@@ -18,7 +18,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - **Data access.** Full task-level outputs (task grades, structural and
   semantic layers, task–ESCO links, task anchors and families) are no longer
   stored in the repository; they are available on request (`DATA_ACCESS.md`)
-  and can be rebuilt from the public inputs with the open code. A random
+  and the grading code that produced them is open (a single rebuild command
+  for 4.2 is not yet provided). A random
   sample of 500 task grades (seed 20261127) is kept for documentation.
   Aggregated results, validation summaries and crosswalks stay in the
   repository.
