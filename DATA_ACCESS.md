@@ -20,6 +20,11 @@ task–ESCO links) are **available on request**:
 Access is granted free of charge for research, teaching and public-policy
 work. Commercial use requires written permission (`LICENSE-DATA`, CC BY-NC 4.0).
 
+**Response time.** Requests for non-commercial use are answered within
+**10 working days**. Editors and reviewers assessing a manuscript that uses
+ITEA are given access on request, free of charge and without conditions
+beyond confidentiality of the review.
+
 **In this repository** you find:
 
 - aggregated results (occupations, ISCO-08 groups);
