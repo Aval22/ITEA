@@ -11,8 +11,9 @@ v4.0 tables).
 18,838 task grades on O\*NET 31.0, the semantic and structural layers, and the
 task–ESCO links) are **available on request**:
 
-- **Zenodo:** request access to the restricted files of the release
-  (concept DOI 10.5281/zenodo.23604652).
+- **Zenodo:** request access to the restricted files of the dataset record
+  [10.5281/zenodo.24587749](https://doi.org/10.5281/zenodo.24587749)
+  (software record of release 4.2.1: 10.5281/zenodo.24587278).
 - **Email:** aval@epistemica.eu, stating who you are and what you will use
   the data for.
 

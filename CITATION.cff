@@ -15,6 +15,9 @@ identifiers:
     value: 10.5281/zenodo.24587278
     description: "Version DOI for ITEA Framework v4.2.1"
   - type: doi
+    value: 10.5281/zenodo.24587749
+    description: "Task-level outputs of v4.2.1 (dataset, files on request)"
+  - type: doi
     value: 10.5281/zenodo.24565337
     description: "Version DOI for ITEA Framework v4.2.0"
   - type: doi
